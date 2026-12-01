@@ -1,7 +1,7 @@
 public abstract class Empleado {
-    protected String nombre;
-    protected double salario;
-    protected String departamento;
+    private String nombre;
+    private double salario;
+    private String departamento;
 
     public Empleado(String nombre, double salario, String departamento) {
         setNombre(nombre);
