@@ -1,5 +1,6 @@
 public class Gerente extends Empleado{
     private double bono;
+    //no cambia nada si los atributos de la superClase son protected en lugar de privated
 
     public Gerente(String nombre, double salario, String departamento, double bono) {
         super(nombre, salario, departamento);
@@ -19,8 +20,7 @@ public class Gerente extends Empleado{
     }
 
     public double calcularSalarioTotal(){
-        double salarioTotal=getSalario()+getBono();
-        return salarioTotal;
+        return getSalario()+getBono();
     }
 
     @Override

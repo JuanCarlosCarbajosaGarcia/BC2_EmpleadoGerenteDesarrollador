@@ -3,7 +3,7 @@ public class Desarrollador extends Empleado{
 
     public Desarrollador(String nombre, double salario, String departamento, String lenguajeProgramacion) {
         super(nombre, salario, departamento);
-        this.lenguajeProgramacion = lenguajeProgramacion;
+        setLenguajeProgramacion(lenguajeProgramacion);
     }
 
     public String getLenguajeProgramacion() {
